@@ -1,0 +1,33 @@
+Borough,ONS code,Inner or outer London,Decisions,Decided late (%),Average delay among late decisions (weeks),Median delay among late decisions (weeks)
+Barking and Dagenham,E09000002,Outer London,161,39.8,15.4,4.7
+Barnet,E09000003,Outer London,609,47.5,22.1,8
+Bexley,E09000004,Outer London,263,56.7,19.6,14.1
+Brent,E09000005,Outer London,609,42.7,12.8,4
+Bromley,E09000006,Outer London,386,63.2,12.9,7.3
+Camden,E09000007,Inner London,353,61.8,27.4,13.9
+Croydon,E09000008,Outer London,516,60.3,21.8,12.3
+Ealing,E09000009,Outer London,634,64,17.6,7.4
+Enfield,E09000010,Outer London,440,38.2,13.1,5.4
+Greenwich,E09000011,Outer London,246,43.1,18.3,12.5
+Hackney,E09000012,Inner London,294,62.9,44,24.9
+Hammersmith and Fulham,E09000013,Inner London,254,68.1,20.3,9.4
+Haringey,E09000014,Inner London,301,59.5,18.4,8.6
+Harrow,E09000015,Outer London,325,57.8,19,10.2
+Havering,E09000016,Outer London,319,68,12.6,5.1
+Hillingdon,E09000017,Outer London,282,73.4,13.9,7.3
+Hounslow,E09000018,Outer London,226,56.2,19.8,10.9
+Islington,E09000019,Inner London,300,52.3,17.1,7.9
+Kensington and Chelsea,E09000020,Inner London,387,54.3,12,6.9
+Kingston upon Thames,E09000021,Outer London,266,55.6,22.3,8
+Lambeth,E09000022,Inner London,355,60.3,35.9,19.2
+Lewisham,E09000023,Inner London,347,41.2,16.1,5.4
+Merton,E09000024,Outer London,199,69.8,25.9,12.9
+Newham,E09000025,Inner London,242,51.2,30,10.5
+Redbridge,E09000026,Outer London,318,58.8,10.6,4.9
+Richmond upon Thames,E09000027,Outer London,199,61.3,23.7,15.4
+Southwark,E09000028,Inner London,219,54.8,33.1,15
+Sutton,E09000029,Outer London,153,47.1,16.1,10.1
+Tower Hamlets,E09000030,Inner London,111,49.5,38.1,10.6
+Waltham Forest,E09000031,Outer London,301,49.8,35.5,24.1
+Wandsworth,E09000032,Inner London,440,52.5,11.6,6.9
+Westminster,E09000033,Inner London,551,57.4,18,8.8
